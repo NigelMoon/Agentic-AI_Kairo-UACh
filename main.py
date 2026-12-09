@@ -46,7 +46,7 @@ def main():
             )
 
             print(
-                "\nKairouach:",
+                "\nKairo:",
                 result["final_response"]
             )
 

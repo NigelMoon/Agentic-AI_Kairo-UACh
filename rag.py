@@ -86,7 +86,13 @@ def get_retriever():
         embedding_function=get_embeddings(),
     )
 
-    return vector_db.as_retriever(search_kwargs={"k": 5})
+    return vector_db.as_retriever(
+        search_type="similarity_score_threshold",
+        search_kwargs={
+            "k": 5,
+            "score_threshold": 0.78
+            }
+        )
 
 
 if __name__ == "__main__":

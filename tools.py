@@ -28,7 +28,7 @@ def retrieval_rag(query: str) -> str:
     if not os.path.exists(PERSIST_DIR):
         return (
             "El material de estudio aún no está indexado. "
-            "Responde con tu conocimiento general e indícalo."
+            "Responde con el contexto del chat e indícalo."
         )
 
     results = get_retriever().invoke(query)
