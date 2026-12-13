@@ -14,6 +14,7 @@ from nodes import (
     recuperar_historico,
     analizar_alcance,
     responder_fuera_de_scope,
+    responder_caso_especial,
     evaluar_resolucion,
     guardar_respuesta,
 )
@@ -49,6 +50,7 @@ builder.add_node("guardar_mensaje", guardar_mensaje)
 builder.add_node("recuperar_contexto", recuperar_contexto)
 builder.add_node("recuperar_historico", recuperar_historico)
 builder.add_node("analizar_alcance", analizar_alcance)
+builder.add_node("caso_gris",responder_caso_especial)
 builder.add_node("fuera_de_scope", responder_fuera_de_scope)
 builder.add_node("evaluar_resolucion", evaluar_resolucion)
 builder.add_node("guardar_respuesta", guardar_respuesta)
@@ -73,13 +75,12 @@ builder.add_conditional_edges(
     {
         "out_of_scope": "fuera_de_scope",
         "normal": "evaluar_resolucion",
+        "extra_case": "caso_gris",
     }
 )
 
-
-# Fuera de scope
-
 builder.add_edge("fuera_de_scope", END)
+builder.add_edge("caso_gris", END)
 
 
 # Tool loop

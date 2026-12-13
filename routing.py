@@ -2,6 +2,9 @@ from langgraph.graph import END
 
 def route_security(state):
 
+    if state["is_out_of_scope"] is None:
+        return "extra_case"
+
     if state["is_out_of_scope"]:
         return "out_of_scope"
 

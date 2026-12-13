@@ -21,9 +21,20 @@ def consultar_estudiante(student_id: str) -> str:
 
 @tool
 def retrieval_rag(query: str) -> str:
-    """Busca en el material de estudio (apuntes, libros, guías en PDF)
-    los fragmentos más relevantes para la consulta. Úsala para responder
-    dudas de contenido de las asignaturas."""
+    """Busca en el material de estudio de las asignaturas.
+
+    Úsala solo cuando el mensaje ACTUAL del estudiante haga una pregunta
+    concreta sobre contenido de una asignatura. No la uses para saludos,
+    agradecimientos ni mensajes sin pregunta concreta.
+
+    Args:
+        query: Consulta basada únicamente en lo que el estudiante pregunta
+            ahora. No incluyas temas de turnos anteriores salvo que el
+            estudiante se refiera a ellos explícitamente.
+
+    Si no devuelve resultados relevantes, informa al estudiante; no
+    busques otro tema para reemplazar su pregunta.
+    """
 
     if not os.path.exists(PERSIST_DIR):
         return (
