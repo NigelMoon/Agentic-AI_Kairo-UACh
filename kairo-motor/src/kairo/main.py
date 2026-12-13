@@ -1,4 +1,4 @@
-from graph import graph
+from kairo.agent.graph import graph
 
 
 STUDENT_ID = "stud1"

@@ -1,6 +1,6 @@
 import requests
 import json
-from log import get_logger
+from kairo.db.log import get_logger
 
 log_decition = get_logger()
 

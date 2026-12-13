@@ -1,0 +1,14 @@
+services:
+  motor:
+    build: ./kairo-motor
+    env_file: .env
+    volumes:
+      - ./kairo-motor/src:/app/src 
+      - ./data:/data
+      - ./kairo-motor/docs:/app/docs:ro
+      - hf_cache:/app/.cache/huggingface
+    stdin_open: true
+    tty: true
+
+volumes:
+  hf_cache:

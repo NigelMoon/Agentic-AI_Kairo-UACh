@@ -7,9 +7,10 @@ from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_chroma import Chroma
 
+from kairo.config import DOCS_DIR, CHROMA_DIR
 
-PDF_FOLDER = "docs"
-PERSIST_DIR = "chroma_db"
+PDF_FOLDER = str(DOCS_DIR)
+PERSIST_DIR = str(CHROMA_DIR)
 EMBEDDING_MODEL = "intfloat/multilingual-e5-large"
 
 

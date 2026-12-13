@@ -2,8 +2,8 @@ import os
 
 from langchain_core.tools import tool
 
-from database import get_student
-from rag import get_retriever, PERSIST_DIR
+from kairo.db.database import get_student
+from kairo.rag.rag import get_retriever, PERSIST_DIR
 
 
 @tool

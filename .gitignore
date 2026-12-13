@@ -1,8 +1,4 @@
-.venv
-\.env
-\__pycache__
-\template
-\docs
-\chroma_db
-\venv
-\logs
+.env
+data/
+__pycache__/
+Template/

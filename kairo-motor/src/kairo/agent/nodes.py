@@ -1,19 +1,19 @@
 from langchain_core.messages import SystemMessage
 
-from llm import llm
+from kairo.models.llm import llm
 
-from decition_model import scope
+from kairo.models.decision_model import scope
 
-from tools import consultar_estudiante, retrieval_rag
+from kairo.agent.tools import consultar_estudiante, retrieval_rag
 
-from database import (
+from kairo.db.database import (
     save_message,
     save_ai_message,
     get_student,
     get_historial,
 )
 
-from log import get_logger
+from kairo.db.log import get_logger
 
 # HERRAMIENTAS
 

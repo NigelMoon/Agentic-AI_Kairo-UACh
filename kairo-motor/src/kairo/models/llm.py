@@ -1,6 +1,6 @@
 from langchain_openai import ChatOpenAI
 
-from config import (
+from kairo.config import (
     OPENROUTER_API_KEY,
     OPENROUTER_URL,
     OPENROUTER_MODEL,

@@ -6,9 +6,9 @@ from langgraph.graph import (
 
 from langgraph.prebuilt import ToolNode
 
-from state import KairoState
+from kairo.agent.state import KairoState
 
-from nodes import (
+from kairo.agent.nodes import (
     guardar_mensaje,
     recuperar_contexto,
     recuperar_historico,
@@ -19,12 +19,12 @@ from nodes import (
     guardar_respuesta,
 )
 
-from routing import (
+from kairo.agent.routing import (
     route_security,
     route_after_llm,
 )
 
-from tools import consultar_estudiante, retrieval_rag
+from kairo.agent.tools import consultar_estudiante, retrieval_rag
 
 
 # ─────────────────────────────────────────────

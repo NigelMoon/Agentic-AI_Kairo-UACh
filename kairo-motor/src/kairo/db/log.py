@@ -1,8 +1,8 @@
 import logging
 from datetime import datetime
-from pathlib import Path
+from kairo.config import DATA_DIR
 
-LOG_FILE = Path("logs/Log.txt")
+LOG_FILE = DATA_DIR / "LOG.txt"
 
 class TxtFormatter(logging.Formatter):
     def format(self,record):

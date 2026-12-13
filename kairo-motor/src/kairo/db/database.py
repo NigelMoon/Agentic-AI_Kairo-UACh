@@ -20,6 +20,25 @@ conversation_history = {
     ]
 }
 
+"""
+{
+    id
+    tema
+    descripcion
+
+    {
+        mensaje usuario
+        respuesta
+
+    }
+}
+
+"""
+
+
+# Funciones temporales
+
+
 def save_message(student_id:str, message:str):
     if (student_id not in conversation_history):
         conversation_history[student_id] = []
